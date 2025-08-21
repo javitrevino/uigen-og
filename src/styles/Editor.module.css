@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.mainContent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.editorWrapper,
+.preview {
+  flex: 1 1 45%;
+  min-width: 300px;
+  height: 500px;
+}
+
+.preview h2 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .editorWrapper,
+  .preview {
+    flex: 1 1 100%;
+  }
+}

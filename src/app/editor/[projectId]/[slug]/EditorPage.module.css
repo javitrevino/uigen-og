@@ -1,0 +1,120 @@
+.container {
+  background-color: #121212;
+  color: #ffffff;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-x: auto;
+}
+
+.header {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.flexGrow {
+  flex: 1;
+}
+
+.alignCenter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saveStatus {
+  color: #00C851;
+}
+
+.saveStatus.saving {
+  color: #ffbb33;
+}
+
+.saveStatus.error {
+  color: #ff4444;
+}
+
+.mainContent {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+  min-width: 0;
+}
+
+.resizeHandle {
+  width: 4px;
+  background: #333;
+  margin: 0 8px;
+  cursor: col-resize;
+}
+
+.codeEditor {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 60px); /* Accounts for header height */
+  min-height: 0;
+  background-color: #1e1e1e;
+}
+
+.editorContainer {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+.previewArea {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+  min-width: 0;
+  background-color: #45474C;
+}
+
+.inputField {
+  padding: 5px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.renameButtons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.renameButton {
+  padding: 5px 10px;
+  background-color: #444;
+  border: none;
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.renameButton:hover {
+  background-color: #555;
+}
+
+.renameButton:active {
+  background-color: #666;
+}
+
+.paneHeader {
+  padding: 8px 16px;
+  background: #1e1e1e;
+  color: #fff;
+  font-weight: 500;
+  border-bottom: 1px solid #333;
+}
+
+
+

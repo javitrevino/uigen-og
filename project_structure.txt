@@ -1,0 +1,79 @@
+.
+├── README.md
+├── jsconfig.json
+├── lib
+│   └── projects.js
+├── next.config.mjs
+├── package-lock.json
+├── package.json
+├── project_structure.txt
+├── public
+│   └── fonts
+│       ├── Roboto-Black.ttf
+│       ├── Roboto-BlackItalic.ttf
+│       ├── Roboto-Bold.ttf
+│       ├── Roboto-BoldItalic.ttf
+│       ├── Roboto-Italic.ttf
+│       ├── Roboto-Light.ttf
+│       ├── Roboto-LightItalic.ttf
+│       ├── Roboto-Medium.ttf
+│       ├── Roboto-MediumItalic.ttf
+│       ├── Roboto-Regular.ttf
+│       ├── Roboto-Thin.ttf
+│       └── Roboto-ThinItalic.ttf
+├── src
+│   ├── app
+│   │   ├── Providers.js
+│   │   ├── editor
+│   │   │   └── [id]
+│   │   │       └── page.js
+│   │   ├── favicon.ico
+│   │   ├── fonts
+│   │   │   ├── GeistMonoVF.woff
+│   │   │   └── GeistVF.woff
+│   │   ├── globals.css
+│   │   ├── layout.js
+│   │   ├── login
+│   │   │   └── page.js
+│   │   ├── page.js
+│   │   ├── page.module.css
+│   │   ├── preview
+│   │   │   └── [id]
+│   │   │       └── page.js
+│   │   ├── projects
+│   │   │   └── page.js
+│   │   ├── signup
+│   │   │   └── page.js
+│   │   └── test
+│   │       └── page.js
+│   ├── components
+│   │   ├── Navbar.js
+│   │   ├── Preview.js
+│   │   ├── TestComponent.js
+│   │   ├── UIGen
+│   │   │   ├── MuiButton.js
+│   │   │   ├── UIDropdown.js
+│   │   │   ├── UIFlex.js
+│   │   │   ├── UILink.js
+│   │   │   ├── UIMockup.js
+│   │   │   ├── UISidebar.js
+│   │   │   └── index.js
+│   │   └── editor-components
+│   │       ├── CodeEditor.js
+│   │       ├── Header.js
+│   │       └── PreviewArea.js
+│   ├── context
+│   │   ├── TestContext.js
+│   │   └── UserContext.js
+│   ├── lib
+│   │   ├── projects.js
+│   │   └── supabaseClient.js
+│   ├── styles
+│   │   └── Editor.module.css
+│   └── utils
+│       ├── serverRender.js
+│       └── transpile.js
+└── utils
+    └── broadcast.js
+
+23 directories, 54 files

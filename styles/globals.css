@@ -1,0 +1,35 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #1d1d1f;
+  color: #ffffff; /* Add light text color for contrast */
+}
+
+html, body, #__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Or more specifically */
+ button, input, h1, h2, h3,  h4 {
+  font-family: var(--font-inter), sans-serif;
+
+
+
+
+}
+
+button {
+  font-weight: 600;
+}
+
+/* Override for Monaco Editor */
